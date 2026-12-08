@@ -1,0 +1,45 @@
+{
+  "suite_id": "squash-winter-eval-2026",
+  "k": 4,
+  "cases": [
+    {
+      "query_id": "Q-01",
+      "requested_slot_utc": "2026-12-07T14:00:00Z",
+      "slot_duration_min": 45,
+      "target_quotas": {"slow_high_grip": 2, "medium_tour": 1, "fast_slick": 1},
+      "relevance_grades": {
+        "GL-SHOW-01": 3,
+        "GL-TOUR-02": 3,
+        "GL-GRIP-04": 2,
+        "GL-FAST-03": 2,
+        "GL-TOUR-05": 1,
+        "GL-FAST-06": 1
+      },
+      "baseline_slate": [
+        {"court_id": "GL-SHOW-01", "wall_speed_class": "slow_high_grip", "glass_tint_grade": "cobalt_broadcast", "maint_windows": []},
+        {"court_id": "GL-GRIP-04", "wall_speed_class": "slow_high_grip", "glass_tint_grade": "clear_anti_glare", "maint_windows": []},
+        {"court_id": "GL-GRIP-07", "wall_speed_class": "slow_high_grip", "glass_tint_grade": "frosted_privacy", "maint_windows": [{"start_utc": "2026-12-07T14:15:00Z", "end_utc": "2026-12-07T15:00:00Z"}]},
+        {"court_id": "GL-TOUR-02", "wall_speed_class": "medium_tour", "glass_tint_grade": "clear_anti_glare", "maint_windows": []}
+      ],
+      "reranked_slate": [
+        {"court_id": "GL-SHOW-01", "wall_speed_class": "slow_high_grip", "glass_tint_grade": "cobalt_broadcast", "maint_windows": []},
+        {"court_id": "GL-TOUR-02", "wall_speed_class": "medium_tour", "glass_tint_grade": "clear_anti_glare", "maint_windows": []},
+        {"court_id": "GL-FAST-03", "wall_speed_class": "fast_slick", "glass_tint_grade": "frosted_privacy", "maint_windows": []},
+        {"court_id": "GL-GRIP-04", "wall_speed_class": "slow_high_grip", "glass_tint_grade": "clear_anti_glare", "maint_windows": []}
+      ]
+    },
+    {
+      "query_id": "Q-02-EMPTY-REL",
+      "requested_slot_utc": "2026-12-07T16:30:00Z",
+      "slot_duration_min": 45,
+      "target_quotas": {"slow_high_grip": 1, "medium_tour": 1, "fast_slick": 1},
+      "relevance_grades": {},
+      "baseline_slate": [
+        {"court_id": "GL-TOUR-05", "wall_speed_class": "medium_tour", "glass_tint_grade": "cobalt_broadcast", "maint_windows": []}
+      ],
+      "reranked_slate": [
+        {"court_id": "GL-TOUR-05", "wall_speed_class": "medium_tour", "glass_tint_grade": "cobalt_broadcast", "maint_windows": []}
+      ]
+    }
+  ]
+}

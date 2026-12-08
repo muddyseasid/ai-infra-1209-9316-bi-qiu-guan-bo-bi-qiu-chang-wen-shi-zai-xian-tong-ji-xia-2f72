@@ -1,0 +1,24 @@
+services:
+  squash-court-rank:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "23316:8000"
+    environment:
+      SQUASH_VAULT_DB: /tmp/squash_court_vault.sqlite
+      SQUASH_POLICY_PATH: /app/configs/squash_policy.json
+      SQUASH_SEED_PATH: /app/configs/squash_seed.json
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "python3",
+          "-c",
+          "import urllib.request, sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8000/healthz', timeout=3).status == 200 else 1)",
+        ]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 5s
+    restart: unless-stopped

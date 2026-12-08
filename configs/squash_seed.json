@@ -1,0 +1,43 @@
+{
+  "baseline_stats": {
+    "rebound_cor_ms": {
+      "count": 240,
+      "mean": 100028.45,
+      "m2": 3184.62
+    },
+    "dew_margin_c": {
+      "count": 240,
+      "mean": 4.85,
+      "m2": 582.10
+    },
+    "rel_humidity_pct": {
+      "count": 240,
+      "mean": 48.20,
+      "m2": 6420.50
+    },
+    "surface_friction_idx": {
+      "count": 240,
+      "mean": 0.72,
+      "m2": 1.88
+    }
+  },
+  "calibration_probes": [
+    {"logits": [2.4, 0.3, -1.8], "label": 0},
+    {"logits": [1.8, 0.9, -0.6], "label": 0},
+    {"logits": [0.7, 1.5, -0.4], "label": 1},
+    {"logits": [-0.5, 1.9, 0.2], "label": 1},
+    {"logits": [-1.4, 0.2, 2.3], "label": 2},
+    {"logits": [1.1, 0.8, 0.6], "label": 0},
+    {"logits": [0.2, 1.1, 0.9], "label": 1},
+    {"logits": [-0.8, -0.2, 1.7], "label": 2}
+  ],
+  "ranker_weights": {
+    "rebound_z": 0.42,
+    "dew_margin_z": 0.55,
+    "humidity_z": -0.34,
+    "friction_z": 0.31,
+    "ball_dot_match": 0.85,
+    "skill_alignment": 0.62,
+    "base_logit_scale": 0.38
+  }
+}

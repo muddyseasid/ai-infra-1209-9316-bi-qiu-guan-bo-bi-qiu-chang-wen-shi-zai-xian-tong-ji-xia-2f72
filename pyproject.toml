@@ -1,0 +1,14 @@
+[build-system]
+requires = []
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "squash-court-rank"
+version = "0.1.0"
+description = "Squash glass-court fine ranker, wall-speed diversity scatter, and dehumidification window reranker"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+squash-court-rank = "squash_court_rank.cli:main"

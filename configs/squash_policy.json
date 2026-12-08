@@ -1,0 +1,43 @@
+{
+  "policy_id": "club-winter-2026",
+  "version": 1,
+  "effective_utc": "2026-12-07T00:00:00Z",
+  "wall_speed_quotas": {
+    "slow_high_grip": 0.40,
+    "medium_tour": 0.35,
+    "fast_slick": 0.25
+  },
+  "max_slate_size": 6,
+  "scatter_window_size": 3,
+  "wallspeed_repeat_penalty": 0.28,
+  "tint_repeat_penalty": 0.16,
+  "temperature_scale": 1.32,
+  "ood_energy_threshold": -0.85,
+  "min_dew_margin_c": 1.5,
+  "freshness_decay_per_hour": 0.085,
+  "global_dehumid_windows": [
+    {
+      "window_id": "HVAC-NORTH-01",
+      "court_wing": "show_glass",
+      "start_utc": "2026-12-07T13:00:00Z",
+      "end_utc": "2026-12-07T14:00:00Z",
+      "reason": "chiller_coil_defrost"
+    },
+    {
+      "window_id": "HVAC-EAST-02",
+      "court_wing": "training_glass",
+      "start_utc": "2026-12-07T15:00:00Z",
+      "end_utc": "2026-12-07T16:15:00Z",
+      "reason": "condensation_wipe_and_desiccant"
+    }
+  ],
+  "stage_dag": {
+    "player_ctx_prep": [],
+    "bounce_welford_norm": ["player_ctx_prep"],
+    "court_safety_ranker": ["bounce_welford_norm"],
+    "wallspeed_div_mixer": ["court_safety_ranker"],
+    "dehumid_maint_rerank": ["wallspeed_div_mixer"],
+    "court_rank_ledger": ["dehumid_maint_rerank"],
+    "squash_eval_suite": ["dehumid_maint_rerank"]
+  }
+}

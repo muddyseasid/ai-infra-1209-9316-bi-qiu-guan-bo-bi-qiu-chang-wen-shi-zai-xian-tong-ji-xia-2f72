@@ -1,0 +1,137 @@
+{
+  "request_id": "REQ-20261207-001",
+  "player": {
+    "player_id": "MEM-4082",
+    "skill_tier": "club_a",
+    "preferred_ball_dot": "double_yellow",
+    "requested_slot_utc": "2026-12-07T14:00:00Z",
+    "slot_duration_min": 45,
+    "warm_up_temp_c": 21.5
+  },
+  "candidates": [
+    {
+      "court_id": "GL-SHOW-01",
+      "court_wing": "show_glass",
+      "wall_speed_class": "slow_high_grip",
+      "glass_tint_grade": "cobalt_broadcast",
+      "ball_dot_compat": ["double_yellow", "single_yellow"],
+      "rebound_cor_ms": 100026.2,
+      "panel_temp_c": 21.4,
+      "dew_point_c": 15.2,
+      "rel_humidity_pct": 44.5,
+      "surface_friction_idx": 0.81,
+      "base_relevance_logit": 2.45,
+      "last_mop_utc": "2026-12-07T13:20:00Z",
+      "maint_windows": [
+        {"window_id": "MW-01", "start_utc": "2026-12-07T13:00:00Z", "end_utc": "2026-12-07T14:00:00Z", "reason": "pre_session_dry"}
+      ]
+    },
+    {
+      "court_id": "GL-TOUR-02",
+      "court_wing": "main_hall",
+      "wall_speed_class": "medium_tour",
+      "glass_tint_grade": "clear_anti_glare",
+      "ball_dot_compat": ["double_yellow", "single_yellow", "red_dot"],
+      "rebound_cor_ms": 100029.8,
+      "panel_temp_c": 21.8,
+      "dew_point_c": 15.6,
+      "rel_humidity_pct": 46.0,
+      "surface_friction_idx": 0.74,
+      "base_relevance_logit": 2.30,
+      "last_mop_utc": "2026-12-07T12:45:00Z",
+      "maint_windows": []
+    },
+    {
+      "court_id": "GL-FAST-03",
+      "court_wing": "east_bay",
+      "wall_speed_class": "fast_slick",
+      "glass_tint_grade": "frosted_privacy",
+      "ball_dot_compat": ["single_yellow", "red_dot"],
+      "rebound_cor_ms": 100033.1,
+      "panel_temp_c": 22.0,
+      "dew_point_c": 16.4,
+      "rel_humidity_pct": 49.0,
+      "surface_friction_idx": 0.62,
+      "base_relevance_logit": 2.10,
+      "last_mop_utc": "2026-12-07T11:30:00Z",
+      "maint_windows": []
+    },
+    {
+      "court_id": "GL-GRIP-04",
+      "court_wing": "west_bay",
+      "wall_speed_class": "slow_high_grip",
+      "glass_tint_grade": "clear_anti_glare",
+      "ball_dot_compat": ["double_yellow"],
+      "rebound_cor_ms": 100025.4,
+      "panel_temp_c": 21.1,
+      "dew_point_c": 14.9,
+      "rel_humidity_pct": 43.2,
+      "surface_friction_idx": 0.84,
+      "base_relevance_logit": 2.25,
+      "last_mop_utc": "2026-12-07T13:10:00Z",
+      "maint_windows": []
+    },
+    {
+      "court_id": "GL-TOUR-05",
+      "court_wing": "south_mezzanine",
+      "wall_speed_class": "medium_tour",
+      "glass_tint_grade": "cobalt_broadcast",
+      "ball_dot_compat": ["double_yellow", "single_yellow"],
+      "rebound_cor_ms": 100028.9,
+      "panel_temp_c": 21.5,
+      "dew_point_c": 16.1,
+      "rel_humidity_pct": 47.5,
+      "surface_friction_idx": 0.71,
+      "base_relevance_logit": 1.95,
+      "last_mop_utc": "2026-12-07T12:15:00Z",
+      "maint_windows": []
+    },
+    {
+      "court_id": "GL-FAST-06",
+      "court_wing": "north_annex",
+      "wall_speed_class": "fast_slick",
+      "glass_tint_grade": "clear_anti_glare",
+      "ball_dot_compat": ["double_yellow", "red_dot"],
+      "rebound_cor_ms": 100032.6,
+      "panel_temp_c": 22.1,
+      "dew_point_c": 16.0,
+      "rel_humidity_pct": 46.8,
+      "surface_friction_idx": 0.65,
+      "base_relevance_logit": 1.88,
+      "last_mop_utc": "2026-12-07T13:05:00Z",
+      "maint_windows": []
+    },
+    {
+      "court_id": "GL-GRIP-07",
+      "court_wing": "training_glass",
+      "wall_speed_class": "slow_high_grip",
+      "glass_tint_grade": "frosted_privacy",
+      "ball_dot_compat": ["double_yellow", "single_yellow"],
+      "rebound_cor_ms": 100025.8,
+      "panel_temp_c": 21.0,
+      "dew_point_c": 15.8,
+      "rel_humidity_pct": 48.0,
+      "surface_friction_idx": 0.79,
+      "base_relevance_logit": 1.72,
+      "last_mop_utc": "2026-12-07T12:55:00Z",
+      "maint_windows": [
+        {"window_id": "MW-07", "start_utc": "2026-12-07T14:15:00Z", "end_utc": "2026-12-07T15:00:00Z", "reason": "dehumidifier_cycle"}
+      ]
+    },
+    {
+      "court_id": "GL-TOUR-08",
+      "court_wing": "main_hall",
+      "wall_speed_class": "medium_tour",
+      "glass_tint_grade": "frosted_privacy",
+      "ball_dot_compat": ["single_yellow", "red_dot", "blue_dot"],
+      "rebound_cor_ms": 100029.1,
+      "panel_temp_c": 21.6,
+      "dew_point_c": 15.9,
+      "rel_humidity_pct": 47.0,
+      "surface_friction_idx": 0.73,
+      "base_relevance_logit": 1.64,
+      "last_mop_utc": "2026-12-07T12:00:00Z",
+      "maint_windows": []
+    }
+  ]
+}
